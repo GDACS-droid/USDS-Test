@@ -1,0 +1,341 @@
+{
+  "generated_at": "2026-01-29T21:31:22.217379",
+  "total_comparisons": 5,
+  "results": [
+    {
+      "table_pair": "beneficiary_2008",
+      "legacy_table": "beneficiary_legacy_2008",
+      "newsys_table": "beneficiary_newsys_2008",
+      "row_counts": {
+        "legacy": 116352,
+        "newsys": 116352,
+        "diff": 0,
+        "diff_pct": 0.0
+      },
+      "key_coverage": {
+        "only_legacy": 49,
+        "only_newsys": 49,
+        "in_both": 116303,
+        "duplicates_legacy": 0,
+        "duplicates_newsys": 0
+      },
+      "field_mismatches": {
+        "MEDREIMB_OP": 0.01031787658099963,
+        "BENE_RACE_CD": 0.0,
+        "SP_DIABETES": 0.0,
+        "BENE_BIRTH_DT": 0.05416885205024805,
+        "PPPYMT_IP": 0.007738407435749723,
+        "SP_ISCHMCHT": 0.0,
+        "SP_STATE_CODE": 0.0,
+        "PPPYMT_OP": 0.012897345726249539,
+        "MEDREIMB_CAR": 0.0068785843873330876,
+        "BENE_HI_CVRAGE_TOT_MONS": 0.0068785843873330876,
+        "PPPYMT_CAR": 0.005158938290499815,
+        "BENE_SMI_CVRAGE_TOT_MONS": 0.006018761338916451,
+        "SP_ALZHDMTA": 0.0,
+        "BENE_DEATH_DT": 0.0,
+        "SP_CHRNKIDN": 0.0,
+        "MEDREIMB_IP": 0.007738407435749723,
+        "PLAN_CVRG_MOS_NUM": 0.008598230484166358,
+        "BENE_ESRD_IND": 0.0,
+        "SP_COPD": 0.0,
+        "SP_CHF": 0.0,
+        "BENE_HMO_CVRAGE_TOT_MONS": 0.01031787658099963,
+        "BENRES_OP": 0.012897345726249539,
+        "SP_OSTEOPRS": 0.0,
+        "BENE_COUNTY_CD": 0.0,
+        "SP_DEPRESSN": 0.0,
+        "BENRES_IP": 0.009458053532582994,
+        "SP_RA_OA": 0.0,
+        "BENRES_CAR": 0.012037522677832903,
+        "BENE_SEX_IDENT_CD": 0.0,
+        "SP_CNCR": 0.0,
+        "SP_STRKETIA": 0.0
+      },
+      "payments": {
+        "legacy_total": 0.0,
+        "newsys_total": 0.0,
+        "delta": 0.0,
+        "distribution": {}
+      },
+      "trends_by_year": {},
+      "type_mismatches": [],
+      "errors": []
+    },
+    {
+      "table_pair": "beneficiary_2009",
+      "legacy_table": "beneficiary_legacy_2009",
+      "newsys_table": "beneficiary_newsys_2009",
+      "row_counts": {
+        "legacy": 114538,
+        "newsys": 114538,
+        "diff": 0,
+        "diff_pct": 0.0
+      },
+      "key_coverage": {
+        "only_legacy": 58,
+        "only_newsys": 58,
+        "in_both": 114480,
+        "duplicates_legacy": 0,
+        "duplicates_newsys": 0
+      },
+      "field_mismatches": {
+        "MEDREIMB_OP": 0.018343815513626835,
+        "BENE_RACE_CD": 0.0,
+        "SP_DIABETES": 0.0,
+        "BENE_BIRTH_DT": 0.055031446540880505,
+        "PPPYMT_IP": 0.012229210342417888,
+        "SP_ISCHMCHT": 0.0,
+        "SP_STATE_CODE": 0.0,
+        "PPPYMT_OP": 0.006114605171208944,
+        "MEDREIMB_CAR": 0.006988120195667365,
+        "BENE_HI_CVRAGE_TOT_MONS": 0.010482180293501047,
+        "PPPYMT_CAR": 0.016596785464709992,
+        "BENE_SMI_CVRAGE_TOT_MONS": 0.009608665269042627,
+        "SP_ALZHDMTA": 0.0,
+        "BENE_DEATH_DT": 0.0,
+        "SP_CHRNKIDN": 0.0,
+        "MEDREIMB_IP": 0.011355695317959469,
+        "PLAN_CVRG_MOS_NUM": 0.006988120195667365,
+        "BENE_ESRD_IND": 0.0,
+        "SP_COPD": 0.0,
+        "SP_CHF": 0.0,
+        "BENE_HMO_CVRAGE_TOT_MONS": 0.013102725366876311,
+        "BENRES_OP": 0.009608665269042627,
+        "SP_OSTEOPRS": 0.0,
+        "BENE_COUNTY_CD": 0.0,
+        "SP_DEPRESSN": 0.0,
+        "BENRES_IP": 0.013102725366876311,
+        "SP_RA_OA": 0.0,
+        "BENRES_CAR": 0.019217330538085255,
+        "BENE_SEX_IDENT_CD": 0.0,
+        "SP_CNCR": 0.0,
+        "SP_STRKETIA": 0.0
+      },
+      "payments": {
+        "legacy_total": 0.0,
+        "newsys_total": 0.0,
+        "delta": 0.0,
+        "distribution": {}
+      },
+      "trends_by_year": {},
+      "type_mismatches": [],
+      "errors": []
+    },
+    {
+      "table_pair": "beneficiary_2010",
+      "legacy_table": "beneficiary_legacy_2010",
+      "newsys_table": "beneficiary_newsys_2010",
+      "row_counts": {
+        "legacy": 112754,
+        "newsys": 112754,
+        "diff": 0,
+        "diff_pct": 0.0
+      },
+      "key_coverage": {
+        "only_legacy": 52,
+        "only_newsys": 52,
+        "in_both": 112702,
+        "duplicates_legacy": 0,
+        "duplicates_newsys": 0
+      },
+      "field_mismatches": {
+        "MEDREIMB_OP": 0.012422139802310519,
+        "BENE_RACE_CD": 0.0,
+        "SP_DIABETES": 0.0,
+        "BENE_BIRTH_DT": 0.04613937640858192,
+        "PPPYMT_IP": 0.009760252701815407,
+        "SP_ISCHMCHT": 0.0,
+        "SP_STATE_CODE": 0.0,
+        "PPPYMT_OP": 0.007985661301485333,
+        "MEDREIMB_CAR": 0.012422139802310519,
+        "BENE_HI_CVRAGE_TOT_MONS": 0.007985661301485333,
+        "PPPYMT_CAR": 0.016858618303135703,
+        "BENE_SMI_CVRAGE_TOT_MONS": 0.007098365601320295,
+        "SP_ALZHDMTA": 0.0,
+        "BENE_DEATH_DT": 0.0,
+        "SP_CHRNKIDN": 0.0,
+        "MEDREIMB_IP": 0.01419673120264059,
+        "PLAN_CVRG_MOS_NUM": 0.004436478500825185,
+        "BENE_ESRD_IND": 0.0,
+        "SP_COPD": 0.0,
+        "SP_CHF": 0.0,
+        "BENE_HMO_CVRAGE_TOT_MONS": 0.009760252701815407,
+        "BENRES_OP": 0.013309435502475556,
+        "SP_OSTEOPRS": 0.0,
+        "BENE_COUNTY_CD": 0.0,
+        "SP_DEPRESSN": 0.0,
+        "BENRES_IP": 0.005323774200990222,
+        "SP_RA_OA": 0.0,
+        "BENRES_CAR": 0.00887295700165037,
+        "BENE_SEX_IDENT_CD": 0.0,
+        "SP_CNCR": 0.0,
+        "SP_STRKETIA": 0.0
+      },
+      "payments": {
+        "legacy_total": 0.0,
+        "newsys_total": 0.0,
+        "delta": 0.0,
+        "distribution": {}
+      },
+      "trends_by_year": {},
+      "type_mismatches": [],
+      "errors": []
+    },
+    {
+      "table_pair": "carrier_1A",
+      "legacy_table": "carrier_legacy_1a",
+      "newsys_table": "carrier_newsys_1a",
+      "row_counts": {
+        "legacy": 2370667,
+        "newsys": 2373066,
+        "diff": 2399,
+        "diff_pct": 0.1011951488758227
+      },
+      "key_coverage": {
+        "only_legacy": 0,
+        "only_newsys": 2399,
+        "in_both": 2370667,
+        "duplicates_legacy": 0,
+        "duplicates_newsys": 0
+      },
+      "field_mismatches": {
+        "DESYNPUF_ID": 0.0,
+        "CLM_FROM_DT": 0.009955004224549462,
+        "CLM_THRU_DT": 0.0,
+        "ICD9_DGNS_CD_1": 0.010419008658744565,
+        "ICD9_DGNS_CD_2": 0.005483688767760297,
+        "PRF_PHYSN_NPI_1": 0.010334644216163636,
+        "TAX_NUM_1": 0.010419008658744565,
+        "HCPCS_CD_1": 0.010208097552292244,
+        "HCPCS_CD_2": 0.004429133235498701,
+        "LINE_NCH_PMT_AMT_1": 0.21702752853943635,
+        "LINE_ALOWD_CHRG_AMT_1": 0.014004497468433989
+      },
+      "payments": {
+        "legacy_total": 207292060.0,
+        "newsys_total": 208362464.75999996,
+        "delta": 1070404.7599999607,
+        "distribution": {
+          "exact_match": 2363315,
+          "under_10": 4488,
+          "under_100": 1697,
+          "under_1000": 66,
+          "under_1": 1100,
+          "over_1000": 1
+        }
+      },
+      "trends_by_year": {
+        "2008": {
+          "claim_count": 856853,
+          "legacy_total": 73331440.0,
+          "newsys_total": 73309353.48,
+          "total_abs_delta": 29555.12,
+          "avg_delta": -0.025776323360016246
+        },
+        "2009": {
+          "claim_count": 929981,
+          "legacy_total": 82273840.0,
+          "newsys_total": 82249777.75,
+          "total_abs_delta": 31190.11,
+          "avg_delta": -0.02587391570365416
+        },
+        "2010": {
+          "claim_count": 583833,
+          "legacy_total": 51686780.0,
+          "newsys_total": 51670250.53999999,
+          "total_abs_delta": 21653.219999999998,
+          "avg_delta": -0.028311965921761866
+        }
+      },
+      "type_mismatches": [
+        {
+          "column": "CLM_ID",
+          "type_legacy": "BIGINT",
+          "type_newsys": "VARCHAR",
+          "type_legacy_normalized": "INTEGER",
+          "type_newsys_normalized": "STRING",
+          "table_pair": "carrier_1A"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "table_pair": "carrier_1B",
+      "legacy_table": "carrier_legacy_1b",
+      "newsys_table": "carrier_newsys_1b",
+      "row_counts": {
+        "legacy": 2370668,
+        "newsys": 2373046,
+        "diff": 2378,
+        "diff_pct": 0.10030927991604055
+      },
+      "key_coverage": {
+        "only_legacy": 0,
+        "only_newsys": 2378,
+        "in_both": 2370668,
+        "duplicates_legacy": 0,
+        "duplicates_newsys": 0
+      },
+      "field_mismatches": {
+        "DESYNPUF_ID": 0.0,
+        "CLM_FROM_DT": 0.009659724600829808,
+        "CLM_THRU_DT": 0.0,
+        "ICD9_DGNS_CD_1": 0.01054555087426835,
+        "ICD9_DGNS_CD_2": 0.0061164195070756424,
+        "PRF_PHYSN_NPI_1": 0.010461186467274203,
+        "TAX_NUM_1": 0.01054555087426835,
+        "HCPCS_CD_1": 0.010376822060280056,
+        "HCPCS_CD_2": 0.003922944925227826,
+        "LINE_NCH_PMT_AMT_1": 0.22213148361558852,
+        "LINE_ALOWD_CHRG_AMT_1": 0.013709216136548855
+      },
+      "payments": {
+        "legacy_total": 207311630.0,
+        "newsys_total": 208367711.66000003,
+        "delta": 1056081.6600000262,
+        "distribution": {
+          "exact_match": 2363154,
+          "under_10": 4698,
+          "under_100": 1626,
+          "under_1000": 53,
+          "under_1": 1137
+        }
+      },
+      "trends_by_year": {
+        "2008": {
+          "claim_count": 857461,
+          "legacy_total": 73205650.0,
+          "newsys_total": 73183036.9,
+          "total_abs_delta": 29935.9,
+          "avg_delta": -0.026372161532711113
+        },
+        "2009": {
+          "claim_count": 933083,
+          "legacy_total": 82938010.0,
+          "newsys_total": 82915676.97999999,
+          "total_abs_delta": 29486.08,
+          "avg_delta": -0.02393465533076907
+        },
+        "2010": {
+          "claim_count": 580124,
+          "legacy_total": 51167970.0,
+          "newsys_total": 51156038.72,
+          "total_abs_delta": 16615.48,
+          "avg_delta": -0.02056677537905689
+        }
+      },
+      "type_mismatches": [
+        {
+          "column": "CLM_ID",
+          "type_legacy": "BIGINT",
+          "type_newsys": "VARCHAR",
+          "type_legacy_normalized": "INTEGER",
+          "type_newsys_normalized": "STRING",
+          "table_pair": "carrier_1B"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

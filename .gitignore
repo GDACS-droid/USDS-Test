@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Raw data (do not commit)
+data/
+data_legacy/
+data_new/
+
+# Generated artifacts (commit only selected small outputs)
+outputs/
+*.duckdb
+
+# Optional local artifacts
+samples/
+profiles/
