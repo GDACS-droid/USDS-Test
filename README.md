@@ -269,3 +269,7 @@ For issues or questions:
 1. Check existing GitHub issues
 2. Review the generated `report.md` for diagnostic information
 3. Enable verbose logging with `--verbose` flag
+
+## Screenshots
+- `screenshots/run_success.png` — successful full run on full carrier files
+- `screenshots/report_preview.png` — report output preview
